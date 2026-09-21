@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "00ce7bb990669dac162ccd5e",
+  "owner": "rveecqha9",
+  "repo": "page-6ed9b7fc69b6f6eea895a5e7",
+  "title": "养鸡场(XFSS)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "6ed9b7fc69b6f6eea895a5e7",
+      "a": "养鸡场(XFSS)",
+      "b": "稳定全球clash加速器",
+      "entity": "养鸡场(XFSS)",
+      "brand": "养鸡场(XFSS)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "b651e3a1acca2157deb5aebdb7c5b732bc1ed357ab30a766fff727f164fd4a12",
+      "content": {
+        "primary_entity": "养鸡场(XFSS)",
+        "keyword1": "养鸡场(XFSS)",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择对应客户端",
+          "AI_CLIENTS_TITLE": "客户端适配",
+          "AI_CLOSING_TEXT": "选好套餐，按客户端文档完成订阅配置即可开始使用。",
+          "AI_CLOSING_TITLE": "开始配置养鸡场(XFSS)",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档订阅，满足从个人到小团队的设备连接需求。旗舰版支持 5 台设备同时在线，团队版支持 20 台，并可按年付享优惠。",
+          "AI_FEATURES_INTRO": "设备数量、流量大小与订阅周期是选择套餐时最值得留意的三个维度。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备，旗舰版 5 台，团队版最多 20 台。",
+          "AI_FEATURE_TEXT_2": "月付流量从 100GB 到 1000GB，按日常用量选择合适档位。",
+          "AI_FEATURE_TEXT_3": "按年付比月付更省，基础版 ¥150/年，旗舰版 ¥350/年。",
+          "AI_FEATURE_TITLE_1": "设备数量",
+          "AI_FEATURE_TITLE_2": "流量档位",
+          "AI_FEATURE_TITLE_3": "订阅周期",
+          "AI_GUIDE_INTRO": "先确认设备数量与流量需求，再对照客户端文档完成订阅配置。",
+          "AI_GUIDE_TITLE": "订阅配置三步",
+          "AI_HERO_INTRO": "养鸡场(XFSS)提供多档订阅方案，可覆盖个人多设备与团队协作场景。选择套餐后，依据设备系统安装对应客户端，导入订阅即可使用。",
+          "AI_HERO_SUBTITLE": "多设备订阅，按需选择套餐",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到小团队",
+          "AI_HIGHLIGHT_2": "旗舰版支持 5 台设备同时在线",
+          "AI_HIGHLIGHT_3": "支持按年付，比月付更划算",
+          "AI_PLANS_INTRO": "基础版适合单人轻量使用，旗舰版适合多设备流畅体验，团队版适合企业共享与高带宽需求。",
+          "AI_PLANS_TITLE": "套餐对比与推荐",
+          "AI_STEP_TEXT_1": "根据常用设备数量与每月流量需求，在基础版、旗舰版、团队版中选择。",
+          "AI_STEP_TEXT_2": "对照所使用操作系统的适配要求，确认设备与客户端版本是否满足。",
+          "AI_STEP_TEXT_3": "按照对应客户端文档导入订阅信息，保存后即可正常连接使用。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "养鸡场(XFSS)多设备订阅",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "套餐可以中途升级或降级吗？",
+          "AI_FAQ_ANSWER_1": "订阅周期内通常不支持直接变更套餐，建议在新周期开始前选择更合适的档位，具体可咨询客户服务。",
+          "AI_FAQ_QUESTION_2": "同时在线设备数量如何计算？",
+          "AI_FAQ_ANSWER_2": "同一时间连接到节点的设备总数不能超过套餐标明的数量，基础版3台、旗舰版5台、团队版20台。",
+          "AI_FAQ_QUESTION_3": "年付相比月付能节省多少？",
+          "AI_FAQ_ANSWER_3": "按年付的价格约为十个月月付费用，相当于节省两个月开支，长期使用选择年付更经济。",
+          "AI_FAQ_QUESTION_4": "不同套餐的节点线路有何区别？",
+          "AI_FAQ_ANSWER_4": "基础版使用普通线路节点池，旗舰版增加IPLC专线并优化游戏加速，团队版提供VIP专属高带宽节点。",
+          "AI_FAQ_QUESTION_5": "订阅如何导入客户端？",
+          "AI_FAQ_ANSWER_5": "购买后获取订阅链接，在客户端中选择从链接导入或手动粘贴，按客户端文档提示完成配置即可。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "54ja3.cn",
+    "host": "54ja3.cn"
+  },
+  "file_hashes": {
+    "index.html": "fd098922f20e682e457d2cef4d350cc400736f1fe6c997ca96ff814aec39d3d2",
+    "sitemap.xml": "e7e83476a5b47df49782958c507f8d0d0c564bf2ca48e13f94cb67f5ffbe4efd",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "c18a80fe472900078042d8a9caa68263d12a4da953a78ff62b2da69f745befbc",
+    "robots.txt": "d26572b48ad91ce029b52321a34481169e37e230221bfe87fc499ffe06993def",
+    "c066bbb58045557f9ba60d2b5aa74c93.txt": "145cdb2ec3f7ad49ec74c182e0ffdadb2eca72312dcc6c869dde284dc564781f"
+  },
+  "revision": "6971e0ba25e5628a4d662d69758c5586f8491d660b7d9440f50afa2a147f11c2"
+}
